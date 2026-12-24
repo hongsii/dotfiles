@@ -11,4 +11,5 @@ return {
     { key = "s", name = "Slack" },
     { key = ",", name = "System Preferences" },
     { key = "u", name = "Visual Studio Code" },
+    { key = "o", name = "Orca" },
 }
